@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+margin: 40px auto;
+padding: 20px;
+background: white;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+h2 {
+margin-top: 0;
+color: #1a73e8;
+font-size: 1.8rem;
+}
+p {
+line-height: 1.6;
+font-size: 1rem;
+}
+ul {
+list-style: none;
+padding: 0;
+}
+ul li {
+background: #e8f0fe;
+margin: 10px 0;
+padding: 12px;
+border-radius: 8px;
+}
+footer {
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+background: #1a73e8;
+color: white;
+}
+</style>
+</head>
+<body>
+
+
+<header>
+<h1>Bijaya Basti Campus</h1>
+</header>
+
+
+<div class="container">
+<h2>About Us</h2>
+<p>
+We offer quality education for bachelor level at our campus. Our goal is to provide
+a strong academic foundation and support students for a better future.
+</p>
+
+
+<h2>What We Offer</h2>
+<ul>
+<li>Bachelor of Education (B.Ed)</li>
+<li>Higher Level Academic Programs</li>
+</ul>
+
+
+<h2>Contact</h2>
+<p>
+Thori Rural Municipality - 4, Parsa<br />
+Bijaya Basti
+</p>
+</div>
+
+
+<footer>
+&copy; 2025 Bijaya Basti Campus. All Rights Reserved.
+</footer>
+
+
+<section style="background:#1a73e8;color:white;padding:40px 20px;text-align:center;margin-top:40px;">
+<h2 style="font-size:2rem;margin-bottom:10px;">Join Bijaya Basti Campus Today</h2>
+<p style="font-size:1.1rem;margin-bottom:20px;">Build your future with quality bachelor-level education and supportive learning environment.</p>
+<a href="#contact" style="background:white;color:#1a73e8;padding:12px 25px;border-radius:8px;font-weight:bold;text-decoration:none;">Contact Us</a>
+</section>
+
+
+<script>
+// Smooth scroll for contact button
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+});
+});
+</script>
+</body>
+</html>
